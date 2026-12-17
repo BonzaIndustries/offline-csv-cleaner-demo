@@ -14,10 +14,12 @@ Quick start
 1. Requires Python 3.10+ (standard library only for this demo)
 2. Run: python demo.py
 
-Full local version (€14)
+Full local version (€15)
 
 Full package (main.py, requirements.txt, .env.example, README.md):
 https://bonza2p.gumroad.com/l/jxqlbw?utm_source=github
+Or get both desktop apps (csv-cleaner.exe +invoice-sorter.exe) in one bundle (29€ instead of 35€):
+https://bonza2p.gumroad.com/l/nhkavl?utm_source=github
 What it adds:
 • Reads all .csv files dropped into input_csvs/ (UTF-8 with or without BOM)
 • Auto-detects ; , or tab delimiters
